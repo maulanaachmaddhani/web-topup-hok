@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Top-Up Token Honor of Kings</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <div class="logo">
+                <h2>Top-Up HOK</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="#packages">Paket</a></li>
+                <li><a href="#contact">Kontak</a></li>
+            </ul>
+            <div class="cart-icon" id="cart-icon">
+                🛒 <span id="cart-count">0</span>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home">
+        <h1>Top-Up Token Honor of Kings</h1>
+        <p>Pilih paket token dan isi ulang akun Anda dengan mudah!</p>
+    </header>
+
+    <main>
+        <div class="container">
+            <div class="selection-section">
+                <form id="topup-form">
+                    <div class="form-group">
+                        <label for="user-id">ID Pengguna Honor of Kings:</label>
+                        <input type="text" id="user-id" name="user-id" required placeholder="Masukkan ID Anda">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Pilih Paket Token:</label>
+                        <div class="packages">
+                            <div class="package" data-value="60" data-price="15000">
+                                <div class="package-info">
+                                    <span class="tokens">60 Token</span>
+                                    <span class="price">Rp 15.000</span>
+                                </div>
+                                <button class="buy-btn" data-value="60" data-price="15000">Beli</button>
+                            </div>
+                            <div class="package" data-value="325" data-price="75000">
+                                <div class="package-info">
+                                    <span class="tokens">325 Token</span>
+                                    <span class="price">Rp 75.000</span>
+                                </div>
+                                <button class="buy-btn" data-value="325" data-price="75000">Beli</button>
+                            </div>
+                            <div class="package" data-value="660" data-price="150000">
+                                <div class="package-info">
+                                    <span class="tokens">660 Token</span>
+                                    <span class="price">Rp 150.000</span>
+                                </div>
+                                <button class="buy-btn" data-value="660" data-price="150000">Beli</button>
+                            </div>
+                            <div class="package" data-value="1800" data-price="400000">
+                                <div class="package-info">
+                                    <span class="tokens">1800 Token</span>
+                                    <span class="price">Rp 400.000</span>
+                                </div>
+                                <button class="buy-btn" data-value="1800" data-price="400000">Beli</button>
+                            </div>
+                            <div class="package" data-value="3850" data-price="850000">
+                                <div class="package-info">
+                                    <span class="tokens">3850 Token</span>
+                                    <span class="price">Rp 850.000</span>
+                                </div>
+                                <button class="buy-btn" data-value="3850" data-price="850000">Beli</button>
+                            </div>
+                            <div class="package" data-value="8100" data-price="1700000">
+                                <div class="package-info">
+                                    <span class="tokens">8100 Token</span>
+                                    <span class="price">Rp 1.700.000</span>
+                                </div>
+                                <button class="buy-btn" data-value="8100" data-price="1700000">Beli</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button type="button" id="add-to-cart-btn">Tambah ke Keranjang</button>
+                </form>
+            </div>
+
+            <div class="cart-section">
+                <h2>Keranjang Belanja</h2>
+                <div id="cart-items">
+                    <p>Keranjang kosong</p>
+                </div>
+                <div id="cart-total" class="hidden">
+                    <p><strong>Total: <span id="total-price">Rp 0</span></strong></p>
+                </div>
+                <button type="button" id="checkout-btn" class="hidden">Checkout</button>
+            </div>
+        </div>
+
+        <div id="checkout-form" class="hidden">
+            <h2>Checkout</h2>
+            <div id="checkout-summary">
+                <h3>Ringkasan Pesanan</h3>
+                <div id="checkout-items"></div>
+                <div id="checkout-total">
+                </div>
+            </div>
+            <form id="payment-form">
+                <div class="form-group">
+                    <label for="payment-method">Metode Pembayaran:</label>
+                    <select id="payment-method" name="payment-method" required>
+                        <option value="">Pilih Metode</option>
+                        <option value="ovo">OVO</option>
+                        <option value="dana">DANA</option>
+                        <option value="gopay">GoPay</option>
+                        <option value="bank">BRI</option>
+                        <option value="bank-bca">BCA</option>
+                        <option value="bank-mandiri">Mandiri</option>
+                        <option value="bank-bni">BNI</option>
+                    </select>
+                </div>
+                <button type="submit" id="pay-btn">Bayar Sekarang</button>
+            </form>
+            <div id="whatsapp-confirm" class="hidden">
+                <p>Silakan konfirmasi pembayaran melalui WhatsApp:</p>
+                <a id="whatsapp-link" href="#" target="_blank" class="whatsapp-btn">Konfirmasi via WhatsApp</a>
+            </div>
+        </div>
+
+        <div id="result" class="hidden">
+            <h2>Top-Up Berhasil!</h2>
+            <p id="result-message"></p>
+        </div>
+    </main>
+
+    <section id="contact">
+        <div class="contact-container">
+            <h2>Kontak Kami</h2>
+            <p>Jika Anda memiliki pertanyaan atau masalah, hubungi kami:</p>
+            <div class="contact-info">
+                <p><strong>Email:</strong> support@topuphok.com</p>
+                <p><strong>WhatsApp:</strong> +62 878-4929-7435</p>
+                <p><strong>Jam Operasional:</strong> 24/7</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 202 T6op-Up Honor of Kings. Semua hak dilindungi.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
